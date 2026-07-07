@@ -6,11 +6,11 @@ import jsPDF from "jspdf";
 import CertificateTemplate, { CertificateData } from "@/components/CertificateTemplate";
 
 const emptyData: CertificateData = {
-  academyName: "Borcelle Institute",
+  academyName: "Bright Horizon Institute",
   studentName: "",
   courseName: "",
   completionDate: "",
-  location: "California",
+  location: "New Jersey",
   description: "",
   instructorName: "",
   certificateId: "",
